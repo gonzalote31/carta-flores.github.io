@@ -157,23 +157,25 @@ g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
   text-align: center;
   font-weight: 400;
   font-style: normal;
-  font-size: 2.9vw;  
+  font-size: 6vw;  
   background-color: transparent;
   margin: 0;
   margin-top: 60px;
+  text-shadow: -2px -2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff, 2px 2px 0 #fff;
 }
 
 .description {
   color: #ff99aa; /* Descripción en Rosa suave */
   text-align: center;
   font-weight: 300;
-  font-size: 2.4vw; 
+  font-size: 5.5vw; 
   background-color: transparent;
   margin: 0;
+  text-shadow: -2px -2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff, 2px 2px 0 #fff;
 }
 
 .boton {
-  font-size: 1.2em; 
+  font-size: 2.2em; 
   padding: 10px 15px; 
   margin: 20px auto;  
   border: none;
@@ -274,11 +276,8 @@ g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
 
 .modal-content {
     position: relative;
-    padding: 20px;
     background: rgba(255, 255, 255, 0);
     border-radius: 8px;
-    max-width: 40%;
-    max-height: 40%;
 }
 
 .modal-content img {
@@ -292,7 +291,7 @@ g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
 .close-button {
     position: absolute;
     top: -15px;
-    right: -15px;
+    right: 16%;
     background: white;
     color: #333;
     border-radius: 50%;
@@ -1491,7 +1490,7 @@ g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
         </g>
       </svg>
  <div class="content">
-    <h1 class="title">Feliz San Valentín ❤️</h1>
+    <h1 class="title">Feliz Día de la Mujer</h1>
     <h4 class="description">Un detalle especial para ti</h4>
     <button id="openModalBtn" class="boton">Ver Sorpresa</button>
 
@@ -1507,7 +1506,7 @@ g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
     <div id="imageModal" class="modal-overlay">
     <div class="modal-content">
         <span id="closeModalBtn" class="close-button">&times;</span>
-        <img src="carta.png" alt="Una carta especial">
+        <img src="dedicar.png" alt="Una carta especial">
     </div>
 </div>
   <script  src="./script.js"></script>
@@ -1838,6 +1837,12 @@ var tl = gsap
     "flower3"
   );
   </script>
+
+  <!-- Audio de fondo -->
+  <audio autoplay loop>
+    <source src="fondo.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+  </audio>
 
 </body>
 
